@@ -1,0 +1,24 @@
+---
+const orgSlug = "crystal-springs";
+const apiKey = import.meta.env.PUBLIC_ODEVA_API_KEY;
+const apiUrl = "https://booking.odeva.app/graphql";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Odeva · public embed example</title>
+  </head>
+  <body>
+    <odeva-booking-widget api-url={apiUrl} org={orgSlug} api-key={apiKey}
+    ></odeva-booking-widget>
+
+    <script>
+      import "@odeva/booking-widgets";
+    </script>
+  </body>
+</html>

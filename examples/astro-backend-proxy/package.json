@@ -1,0 +1,21 @@
+{
+  "name": "odeva-example-astro-backend-proxy",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/node": "^10.1.1",
+    "@odeva/booking-sdk": "^0.1",
+    "@odeva/booking-widgets": "^0.1",
+    "astro": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
